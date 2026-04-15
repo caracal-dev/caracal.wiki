@@ -24,7 +24,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Qtractor]] | DAW | Yes | 🔵 Native | Yes | [[Ardour]] | Included by default; lightweight native Linux DAW and sequencer. |
 | [[Carla]] | Host / Patchbay | Yes | 🔵 Native | Yes | N/A | Included by default and useful as both a host and compatibility troubleshooting tool. |
 | [[FL Studio]] | DAW | No | 🟡 Partial | No | [[Ardour]] | Often reported as possible under Wine, but plugin bridging, ASIO routing, and updates can be fragile. |
-| [[Ableton Live]] | DAW | No | 🟡 Partial | No | [[Ardour]] | Some users get it running under Wine/yabridge, but it should be treated as experimental until tested on Caracal directly. |
+| [[Ableton Live]] | DAW | No | 🟡 Partial | No | [[Ardour]] | Possible to get it running under Wine/yabridge, but it should be treated as experimental until tested on Caracal directly. |
 | [[Studio One]] | DAW | No | 🟠 Not Yet Supported | Yes | [[Ardour]] | PreSonus now provides a native Linux Flatpak, but Caracal does not currently support it as a recommended path because Flatpak packaging limits practical use with external plugins. |
 | [[Cubase]] | DAW | No | 🔴 No | No | [[Ardour]] | Steinberg tooling and copy protection make it a bad fit for Linux Wine-based setups. |
 | [[Pro Tools]] | DAW | No | 🔴 No | No | [[Ardour]] | iLok and driver expectations make this effectively unsupported on Caracal. |
