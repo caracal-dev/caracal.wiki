@@ -25,22 +25,22 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Carla]] | Host / Patchbay | Yes | 🔵 Native | Yes | N/A | Included by default and useful as both a host and compatibility troubleshooting tool. |
 | [[FL Studio]] | DAW | No | 🟡 Partial | No | [[Ardour]] | Often reported as possible under Wine, but plugin bridging, ASIO routing, and updates can be fragile. |
 | [[Ableton Live]] | DAW | No | 🟡 Partial | No | [[Ardour]] | Possible to get it running under Wine/yabridge, but it should be treated as experimental until tested on Caracal directly. |
-| [[Studio One]] | DAW | No | 🟠 Not Yet Supported | Yes | [[Ardour]] | PreSonus now provides a native Linux Flatpak, but Caracal does not currently support it as a recommended path because Flatpak packaging limits practical use with external plugins. |
+| [[Studio One]] | DAW | Yes | 🟠 Not Yet Supported | Yes | [[Ardour]] | PreSonus now provides a native Linux Flatpak, but Caracal does not currently support it as a recommended path because Flatpak packaging limits practical use with external plugins. |
 | [[Cubase]] | DAW | No | 🔴 No | No | [[Ardour]] | Steinberg tooling and copy protection make it a bad fit for Linux Wine-based setups. |
 | [[Pro Tools]] | DAW | No | 🔴 No | No | [[Ardour]] | iLok and driver expectations make this effectively unsupported on Caracal. |
 | [[FabFilter Pro-Q 3]] | Plugin | No | 🟢 Works | No | [[LSP Plugins]] | A common yabridge target and one of the more realistic modern Windows plugin use cases on Linux. |
 | [[FabFilter Pro-L 2]] | Plugin | No | 🟢 Works | No | [[x42 Plugins]] | Usually a better candidate than heavily protected instrument suites. |
 | [[FabFilter Saturn 2]] | Plugin | No | 🟢 Works | No | [[Guitarix]] | Expected to behave similarly to other standard FabFilter effects under yabridge. |
 | [[Xfer Serum]] | Instrument | No | 🟡 Partial | No | [[Surge XT]] | Frequently attempted on Linux, but GPU/UI behavior and installer flow can vary. |
-| [[Vital]] | Instrument | No | 🟠 Not Yet Supported | Yes | [[Surge XT]] | Native Linux builds exist, but Caracal does not yet ship it in the image or provide an integrated installer flow for it. |
+| [[Vital]] | Instrument | No | 🟠 Not Yet Supported | Yes | [[Vitalium]] [[Surge XT]] | Caracal ships with Vitalium installed. Vital requires the user to setup an account online prior to installation. |
 | [[Kontakt 7]] | Sampler | No | 🔴 No | No | [[Decent Sampler]] | Native Access and library management are the usual blockers. |
 | [[Superior Drummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Some users report partial success under Wine, but large content installs and authorization are pain points. |
 | [[Addictive Drums 2]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Possible in some Wine setups, but not something Caracal should promise yet. |
 | [[EZdrummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Similar caveats to Superior Drummer, with content-management overhead. |
-| [[Valhalla VintageVerb]] | Plugin | No | 🟢 Works | No | [[Dragonfly Reverb]] | A strong candidate for yabridge use because it is comparatively simple and lightweight. |
-| [[Valhalla Delay]] | Plugin | No | 🟢 Works | No | [[Dragonfly Reverb]] | Expected to be one of the safer proprietary effects under Wine/yabridge. |
-| [[iZotope Ozone]] | Plugin | No | 🔴 No | No | [[LSP Plugins]] | Heavy DRM, installer complexity, and UI acceleration make the Ozone suite a poor Linux target. |
-| [[iZotope RX]] | Plugin / Suite | No | 🔴 No | No | [[Tenacity]] | RX standalone and plugin flows are not a realistic Caracal target at the moment. |
+| [[Valhalla VintageVerb]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | A strong candidate for yabridge use because it is comparatively simple and lightweight. |
+| [[Valhalla Delay]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Expected to be one of the safer proprietary effects under Wine/yabridge. |
+| [[iZotope Ozone]] | Plugin | Yes | 🔴 No | No | [[LSP Plugins]] | Heavy DRM, installer complexity, and UI acceleration make the Ozone suite a poor Linux target. |
+| [[iZotope RX]] | Plugin / Suite | Yes | 🔴 No | No | [[Tenacity]] | RX standalone and plugin flows are not a realistic Caracal target at the moment. |
 | [[Native Instruments Massive]] | Instrument | No | 🟡 Partial | No | [[Surge XT]] | Older NI plugins can be more realistic than Kontakt, but Native Access remains a limitation. |
 | [[Native Instruments Reaktor]] | Instrument | No | 🔴 No | No | [[VCV Rack]] | Activation and runtime complexity make it a weak Wine candidate. |
 | [[Omnisphere]] | Instrument | No | 🔴 No | No | [[Surge XT]] | Large libraries and authorization complexity make this an unrealistic Caracal target. |
@@ -48,9 +48,9 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Spitfire LABS]] | Instrument | No | 🟡 Partial | No | [[Decent Sampler]] | Possible in some setups, but library delivery and account tooling are the risk areas. |
 | [[Helix Native]] | Plugin | No | 🟡 Partial | No | [[Guitarix]] | Usable in theory with Wine/yabridge, but licensing and UI testing need direct confirmation. |
 | [[Neural DSP Plugins]] | Plugin | No | 🟡 Partial | No | [[AIDA-X]] | Possible but plugin-specific authorization behavior varies enough that they should remain provisional here. |
-| [[Melodyne]] | Plugin | No | 🔴 No | No | [[Tenacity]] | Deep DAW integration and licensing friction make this a poor Linux recommendation. |
-| [[Waves Plugins]] | Plugin Suite | No | 🔴 No | No | [[LSP Plugins]] | Waves Central is the main blocker; may work but not a practical target for a curated Caracal workflow. |
-| [[OTT (Xfer)]] | Plugin | No | 🟢 Works | No | [[LSP Plugins]] | Small, simple effects like OTT are usually much more realistic than complex suites. |
+| [[Melodyne]] | Plugin | Yes | 🟡 Partial | No | [[Tenacity]] | Works within Studio One but not outside of that. |
+| [[Waves Plugins]] | Plugin Suite | Yes | 🔴 No | No | [[LSP Plugins]] | Waves Central is the main blocker; may work but not a practical target for a curated Caracal workflow. |
+| [[OTT (Xfer)]] | Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | Small, simple effects like OTT are usually much more realistic than complex suites. |
 | [[SPAN]] | Plugin | No | 🟢 Works | No | [[x42 Plugins]] | Utility plugins tend to be among the safest Windows-plugin bridge candidates. |
 
 ## Suggested Next Pages
