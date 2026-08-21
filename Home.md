@@ -28,9 +28,9 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Studio One]] | DAW | Yes | 🟠 Not Yet Supported | Yes | [[Ardour]] | PreSonus now provides a native Linux Flatpak, but Caracal does not currently support it as a recommended path because Flatpak packaging limits practical use with external plugins. |
 | [[Cubase]] | DAW | No | 🔴 No | No | [[Ardour]] | Steinberg tooling and copy protection make it a bad fit for Linux Wine-based setups. |
 | [[Pro Tools]] | DAW | No | 🔴 No | No | [[Ardour]] | iLok and driver expectations make this effectively unsupported on Caracal. |
-| [[FabFilter Pro-Q 3]] | Plugin | No | 🟢 Works | No | [[LSP Plugins]] | A common yabridge target and one of the more realistic modern Windows plugin use cases on Linux. |
-| [[FabFilter Pro-L 2]] | Plugin | No | 🟢 Works | No | [[x42 Plugins]] | Usually a better candidate than heavily protected instrument suites. |
-| [[FabFilter Saturn 2]] | Plugin | No | 🟢 Works | No | [[Guitarix]] | Expected to behave similarly to other standard FabFilter effects under yabridge. |
+| [[FabFilter Pro-Q 3]] | Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | A common yabridge target and one of the more realistic modern Windows plugin use cases on Linux. |
+| [[FabFilter Pro-L 2]] | Plugin | Yes | 🟢 Works | No | [[x42 Plugins]] | Usually a better candidate than heavily protected instrument suites. |
+| [[FabFilter Saturn 2]] | Plugin | Yes | 🟢 Works | No | [[Guitarix]] | Expected to behave similarly to other standard FabFilter effects under yabridge. |
 | [[Xfer Serum]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Works perfectly on Caracal. |
 | [[Vital]] | Instrument | No | 🟠 Not Yet Supported | Yes | [[Vitalium]] [[Surge XT]] | Caracal ships with Vitalium installed. Vital requires the user to setup an account online prior to installation. |
 | [[Kontakt 7]] | Sampler | No | 🔴 No | No | [[Decent Sampler]] | Native Access and library management are the usual blockers. |
