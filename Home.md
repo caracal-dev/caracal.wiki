@@ -35,7 +35,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Vital]] | Instrument | No | 🟠 Not Yet Supported | Yes | [[Vitalium]] [[Surge XT]] | Caracal ships with Vitalium installed. Vital requires the user to setup an account online prior to installation. |
 | [[Kontakt 7]] | Sampler | No | 🔴 No | No | [[Decent Sampler]] | Native Access and library management are the usual blockers. |
 | [[Superior Drummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Some users report partial success under Wine, but large content installs and authorization are pain points. |
-| [[Addictive Drums 2]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Possible in some Wine setups, but not something Caracal should promise yet. |
+| [[Addictive Drums 2]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | Works perfectly on Caracal. |
 | [[EZdrummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Similar caveats to Superior Drummer, with content-management overhead. |
 | [[Valhalla VintageVerb]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | A strong candidate for yabridge use because it is comparatively simple and lightweight. |
 | [[Valhalla Delay]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Expected to be one of the safer proprietary effects under Wine/yabridge. |
