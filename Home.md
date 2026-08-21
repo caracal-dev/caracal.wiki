@@ -57,7 +57,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Cherry Audio Stardust Tape Echo]] | Delay Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Confirmed working as a Windows VST on Caracal. |
 | [[Cherry Audio Surrealistic MG Plus 1]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Confirmed working as a Windows VST on Caracal. |
 | [[Softube Suite]] | Plugin Suite | Yes | 🔴 No | No | [[LSP Plugins]] | Recent testing could not get the suite working. |
-| [[Nembrini Suite]] | Amp / Effects Suite | Yes | 🔴 No | No | [[Guitarix]], [[AIDA-X]] | Recent testing could not get the suite working. |
+| [[Nembrini Suite]] | Amp / Effects Suite | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Recent testing confirms Nembrini is working with latest WINE updates. |
 | [[iZotope Products]] | Plugin Suite | Yes | 🔴 No | No | [[LSP Plugins]], [[Tenacity]] | Recent testing found iLok authorization to be the blocker. |
 | [[Brainworx Oberhausen]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Confirmed working as a Windows VST on Caracal. |
 | [[MNTRA2]] | Instrument | Yes | 🔴 No | No | [[Surge XT]], [[Decent Sampler]] | Packs can install and the instrument may be recoverable with more effort, but recent testing could not get it working. |
