@@ -37,6 +37,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Superior Drummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Some users report partial success under Wine, but large content installs and authorization are pain points. |
 | [[Addictive Drums 2]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | Works perfectly on Caracal. |
 | [[EZdrummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Similar caveats to Superior Drummer, with content-management overhead. |
+| [[Addictive Keys]] | Instrument | Yes | 🟢 Works | No | [[LostAndFoundPiano]] | Works perfectly on Caracal. |
 | [[Valhalla VintageVerb]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | A strong candidate for yabridge use because it is comparatively simple and lightweight. |
 | [[Valhalla Delay]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Expected to be one of the safer proprietary effects under Wine/yabridge. |
 | [[iZotope Ozone]] | Plugin | Yes | 🔴 No | No | [[LSP Plugins]] | Heavy DRM, installer complexity, and UI acceleration make the Ozone suite a poor Linux target. |
@@ -54,6 +55,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[SPAN]] | Plugin | No | 🟢 Works | No | [[x42 Plugins]] | Utility plugins tend to be among the safest Windows-plugin bridge candidates. |
 | [[STL Tones Emissary]] | Amp Plugin | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Confirmed working as a Windows VST on Caracal. |
 | [[STL Tones NadIR]] | Cabinet / IR Plugin | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Confirmed working as a Windows VST on Caracal. |
+| [[STL Tones Paid Apps]] | Amp Plugins | Yes | 🔴 No| No | [[Guitarix]], [[AIDA-X]] | Registration creates an issue. |
 | [[Cherry Audio Stardust Tape Echo]] | Delay Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Confirmed working as a Windows VST on Caracal. |
 | [[Cherry Audio Surrealistic MG Plus 1]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Confirmed working as a Windows VST on Caracal. |
 | [[Softube Suite]] | Plugin Suite | Yes | 🔴 No | No | [[LSP Plugins]] | Recent testing could not get the suite working. |
