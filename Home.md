@@ -31,7 +31,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[FabFilter Pro-Q 3]] | Plugin | No | 🟢 Works | No | [[LSP Plugins]] | A common yabridge target and one of the more realistic modern Windows plugin use cases on Linux. |
 | [[FabFilter Pro-L 2]] | Plugin | No | 🟢 Works | No | [[x42 Plugins]] | Usually a better candidate than heavily protected instrument suites. |
 | [[FabFilter Saturn 2]] | Plugin | No | 🟢 Works | No | [[Guitarix]] | Expected to behave similarly to other standard FabFilter effects under yabridge. |
-| [[Xfer Serum]] | Instrument | Yes | 🟡 Partial | No | [[Surge XT]] | Frequently attempted on Linux, but GPU/UI behavior and installer flow can vary. |
+| [[Xfer Serum]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Works perfectly on Caracal. |
 | [[Vital]] | Instrument | No | 🟠 Not Yet Supported | Yes | [[Vitalium]] [[Surge XT]] | Caracal ships with Vitalium installed. Vital requires the user to setup an account online prior to installation. |
 | [[Kontakt 7]] | Sampler | No | 🔴 No | No | [[Decent Sampler]] | Native Access and library management are the usual blockers. |
 | [[Superior Drummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Some users report partial success under Wine, but large content installs and authorization are pain points. |
