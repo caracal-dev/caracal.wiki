@@ -36,7 +36,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Kontakt 7]] | Sampler | No | 🔴 No | No | [[Decent Sampler]] | Native Access and library management are the usual blockers. |
 | [[Superior Drummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Some users report partial success under Wine, but large content installs and authorization are pain points. |
 | [[Addictive Drums 2]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | Works perfectly on Caracal. |
-| [[EZdrummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Similar caveats to Superior Drummer, with content-management overhead. |
+| [[EZdrummer 3]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | The Toontrack installation manager app is 32-bit and says appears as though installation fails, but in reality it installs correctly. EZDrummer can then be installed from the Toontrack manager app and runs flawlessly. |
 | [[Addictive Keys]] | Instrument | Yes | 🟢 Works | No | [[LostAndFoundPiano]] | Works perfectly on Caracal. |
 | [[Valhalla VintageVerb]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | A strong candidate for yabridge use because it is comparatively simple and lightweight. |
 | [[Valhalla Delay]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Expected to be one of the safer proprietary effects under Wine/yabridge. |
