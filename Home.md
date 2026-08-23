@@ -34,7 +34,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Xfer Serum]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | Works perfectly on Caracal. |
 | [[Vital]] | Instrument | No | 🟠 Not Yet Supported | Yes | [[Vitalium]] [[Surge XT]] | Caracal ships with Vitalium installed. Vital requires the user to setup an account online prior to installation. |
 | [[Kontakt 7]] | Sampler | No | 🔴 No | No | [[Decent Sampler]] | Native Access and library management are the usual blockers. |
-| [[Superior Drummer 3]] | Instrument | No | 🟡 Partial | No | [[Hydrogen]] | Some users report partial success under Wine, but large content installs and authorization are pain points. |
+| [[Superior Drummer 3]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | The Toontrack installation manager app is 32-bit and says appears as though installation fails, but in reality it installs correctly. Superior Drummer can then be installed from the Toontrack manager app and runs flawlessly. |
 | [[Addictive Drums 2]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | Works perfectly on Caracal. |
 | [[EZdrummer 3]] | Instrument | Yes | 🟢 Works | No | [[Hydrogen]] | The Toontrack installation manager app is 32-bit and says appears as though installation fails, but in reality it installs correctly. EZDrummer can then be installed from the Toontrack manager app and runs flawlessly. |
 | [[Addictive Keys]] | Instrument | Yes | 🟢 Works | No | [[LostAndFoundPiano]] | Works perfectly on Caracal. |
@@ -73,7 +73,8 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Denise Noize Retro]] | Noise / Lo-Fi Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | Confirmed working as a Windows VST on Caracal. |
 | [[DJ Swivel Spread]] | Stereo Plugin | Yes | 🟡 Partial | No | [[LSP Plugins]] | The plugin appears to run, but account authorization still needs a working path. |
 | [[Soundspot Oracle]] | Reverb Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Confirmed working as a Windows VST on Caracal. |
-| [[Audiority Polycomp]] | Dynamics Plugin | Yes | 🟡 Partial | No | [[LSP Plugins]] | Audio signal works, but the GUI was unresponsive in recent testing. |
+| [[Audiority Polycomp]] | Dynamics Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | Works perfectly on Caracal OS. |
+| [[Mercuriall Ampbox]] | Amp Sim | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Works perfectly on Caracal OS. |
 
 ## Suggested Next Pages
 
