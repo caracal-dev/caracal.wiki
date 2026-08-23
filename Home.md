@@ -42,7 +42,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Valhalla Delay]] | Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Expected to be one of the safer proprietary effects under Wine/yabridge. |
 | [[iZotope Ozone]] | Plugin | Yes | 🔴 No | No | [[LSP Plugins]] | Heavy DRM, installer complexity, and UI acceleration make the Ozone suite a poor Linux target. |
 | [[iZotope RX]] | Plugin / Suite | Yes | 🔴 No | No | [[Tenacity]] | RX standalone and plugin flows are not a realistic Caracal target at the moment. |
-| [[Native Instruments Massive]] | Instrument | No | 🟡 Partial | No | [[Surge XT]] | Older NI plugins can be more realistic than Kontakt, but Native Access remains a limitation. |
+| [[Native Instruments Massive]] | Instrument | Yes | 🟢 Works | No | [[Surge XT]] | OConfirmed working as a Windows VST on Caracal. |
 | [[Native Instruments Reaktor]] | Instrument | No | 🔴 No | No | [[VCV Rack]] | Activation and runtime complexity make it a weak Wine candidate. |
 | [[Omnisphere]] | Instrument | No | 🔴 No | No | [[Surge XT]] | Large libraries and authorization complexity make this an unrealistic Caracal target. |
 | [[Keyscape]] | Instrument | No | 🔴 No | No | [[LostAndFoundPiano]] | Same general Spectrasonics constraints as Omnisphere. |
@@ -75,6 +75,7 @@ This page tracks common DAWs and plugins people are likely to ask about. Individ
 | [[Soundspot Oracle]] | Reverb Plugin | Yes | 🟢 Works | No | [[Dragonfly Reverb]] | Confirmed working as a Windows VST on Caracal. |
 | [[Audiority Polycomp]] | Dynamics Plugin | Yes | 🟢 Works | No | [[LSP Plugins]] | Works perfectly on Caracal OS. |
 | [[Mercuriall Ampbox]] | Amp Sim | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Works perfectly on Caracal OS. |
+| [[Guitar Rig 6]] | Amp Sim | Yes | 🟢 Works | No | [[Guitarix]], [[AIDA-X]] | Works perfectly on Caracal OS. |
 
 ## Suggested Next Pages
 
