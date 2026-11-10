@@ -23,6 +23,7 @@ The community projects documented below bridge this gap by implementing native p
 | [**SysEx Controls**](https://github.com/soyersoyer/sysex-controls) | Akai (MPK Mini series), Arturia (KeyStep, BeatStep), Korg (nanoKONTROL) | C / Libadwaita / GTK4 | Native desktop alternative to vendor MIDI control centers; reads, modifies, and commits pad mappings, CC assignments, and velocity curves via SysEx. |
 | [**maschine.rs**](https://github.com/wrl/maschine.rs) | NI Maschine Mk2, Maschine Mikro Mk1/Mk2 | Rust / HIDraw | Native Linux driver handling the proprietary USB HID protocol; exposes an ALSA MIDI output and drives pad backlights. |
 | [**DECKARD**](https://github.com/Panic-Signals/Deckard) | NI Maschine Hardware Workflow | Rust | Standalone groovebox host with pattern sequencing, drum synths, sampler, and VST3 hosting designed for Maschine-style hardware integration. |
+| [**Sonic Master**](https://github.com/Skyggedans/SonicMaster) | Sonicake Editor (Pocket Master/Smart Box) | Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box |
 
 ---
 
