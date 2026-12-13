@@ -24,7 +24,7 @@ The community projects documented below bridge this gap by implementing native p
 | [**maschine.rs**](https://github.com/wrl/maschine.rs) | NI Maschine Mk2, Maschine Mikro Mk1/Mk2 | Rust / HIDraw | Native Linux driver handling the proprietary USB HID protocol; exposes an ALSA MIDI output and drives pad backlights. |
 | [**DECKARD**](https://github.com/Panic-Signals/Deckard) | NI Maschine Hardware Workflow | Rust | Standalone groovebox host with pattern sequencing, drum synths, sampler, and VST3 hosting designed for Maschine-style hardware integration. |
 | [**Sonic Master**](https://github.com/Skyggedans/SonicMaster) | Sonicake Editor (Pocket Master/Smart Box) | Dart | Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box |
-
+| [**FxFloorboard**](sourceforge.net/projects/fxfloorboard) | C++ | graphical editor for Boss Katana amps, GT-100/GT-1000, SY-300, and GR-55 |
 ---
 
 ## Device Class Breakdowns
